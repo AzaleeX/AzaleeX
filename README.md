@@ -8,7 +8,7 @@
 <h3 align="center">
   Alias: <strong>Azalee</strong></h3>
 <h3 align="center">
-  21 years old... But I will be <strong>22</strong> in <strong>282 days 🎉</strong>
+  21 years old... But I will be <strong>22</strong> in <strong>281 days 🎉</strong>
 <h3/>
 <h3 align="center">
   Description: is a dedicated development student who is committed to achieving continuous improvement.</h3>
@@ -51,5 +51,5 @@
 </p>
 
 ---
-📅 Last update of my README was **24/12/2026**
-at **7:0:26**
+📅 Last update of my README was **25/12/2026**
+at **7:22:52**
